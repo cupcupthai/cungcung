@@ -13,14 +13,14 @@ https://vidsemar.pages.dev/terraluna3/205.mpd
 #EXTINF:-1 tvg-id="GTV HD - [Channel 3].id" tvg-url="https://www.bevy.be/bevyfiles/indonesia.xml" tvg-logo="https://i.ibb.co.com/39DJnjwt/GTV.png" group-title="NASIONAL", GTV
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-http://qtv.my.id/vision/index.m3u8?id=3
+https://rctiplus.dopaminetv.my.id/rctiplus/gtv/redirect.m3u8
 
 =======================================
 
 #EXTINF:-1 tvg-id="RCTI - [Channel 1].id" tvg-url="https://www.bevy.be/bevyfiles/indonesia.xml" tvg-logo="https://i.ibb.co.com/8LSDx2WG/RCTI.png" group-title="NASIONAL",RCTI
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-http://qtv.my.id/vision/index.m3u8?id=1
+https://rctiplus.dopaminetv.my.id/rctiplus/rcti/redirect.m3u8
 
 
 
@@ -30,7 +30,7 @@ http://qtv.my.id/vision/index.m3u8?id=1
 #EXTINF:-1 tvg-id="MNCTV HD - [Channel 2].id" tvg-url="https://www.bevy.be/bevyfiles/indonesia.xml" tvg-logo="https://i.ibb.co.com/F48M3H1r/MNC.png" group-title="NASIONAL",MNC TV
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-http://qtv.my.id/vision/index.m3u8?id=2
+http://tv.canal86.my.id/rplus2/mnctv.m3u8
 
 =======================================
 
@@ -120,7 +120,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h40/01.m3u8
 #EXTINF:-1 group-title="NASIONAL" tvg-id="iNews HD - [Channel 433].id" tvg-url="https://www.bevy.be/bevyfiles/indonesia.xml" tvg-logo="https://i.ibb.co.com/Dfjt4MKN/INEWS.png",INEWS
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-http://qtv.my.id/vision/index.m3u8?id=4
+https://rctiplus.dopaminetv.my.id/rctiplus/inews/redirect.m3u8
 
 =======================================
 
@@ -219,14 +219,11 @@ http://mkctvnew.my.id/cek2.flv
 
 #EXTINF:-1 tvg-logo="https://cdns.klimg.com/bola.net/library/upload/24/2025/12/1280x720/bri-super-league-log_49d0e29.jpg" group-title="SPORTS INDO", LIGA INDO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
-https://live.maalasror.sch.id/hls/g2mq-rmzp-ct7b-asu6-c8uz.m3u8
+http://123.253.54.61:8000/hls/a52/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.skor.id/uploads/member/images/news/260113125650-259.jpg" group-title="SPORTS INDO", PROLIGA
-#EXT-X-TARGETDURATION:2
-#EXT-X-MEDIA-SEQUENCE:1
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:http-reconnect=true
-https://live2.jorvakstreamcache.com/live/channel21.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://kitasaudara.my.id/o2.m3u8?id=moji
 
 #EXTINF:-1 group-title="SPORTS INDO" tvg-logo="https://images.contentstack.io/v3/assets/blt4b099fa9cc3801a6/blt9c3c0a116b7aa87b/Sky-sports-primary-tile.jpg", SKY SPORT
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
